@@ -4,7 +4,7 @@ Go to edge://extensions
 
 Enable "Developer mode" (bottom-left toggle)
 
-Click "Load unpacked" → select the linkedin-job-saver folder
+Click "Load unpacked" → select the val-e folder
 
 Open any LinkedIn job listing — the button appears next to "Save"
 

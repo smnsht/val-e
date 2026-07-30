@@ -1,6 +1,6 @@
-# job-agent
+# eve
 
-Watches a folder for job XML files saved by the `linkedin-job-saver` browser extension, stores each one in SQLite, and scores new jobs with Gemini using the utility function in `../utility.md`.
+Watches a folder for job XML files saved by the `val-e` browser extension, stores each one in SQLite, and scores new jobs with Gemini using the utility function in `../utility.md`.
 
 ## Setup
 
@@ -29,7 +29,7 @@ Leave it running; it reacts to new files as the extension saves them, and also p
 | Flag | Default | Purpose |
 |---|---|---|
 | `--folder` | `~/Downloads/LinkedInJobs` | Folder to watch (must match the extension's save location) |
-| `--db` | `job-agent/jobs.db` | SQLite database file |
+| `--db` | `eve/jobs.db` | SQLite database file |
 
 Example: `python -u watcher.py --folder D:\Jobs --db D:\Jobs\jobs.db`
 
@@ -37,7 +37,7 @@ Example: `python -u watcher.py --folder D:\Jobs --db D:\Jobs\jobs.db`
 
 - `<folder>/*.xml` — incoming files from the extension, not yet processed
 - `<folder>/processed/` — files moved here once handled (parsed, stored, and — if the Gemini call succeeded — scored)
-- `job-agent/jobs.db` — SQLite database, one row per `job_id`, columns include the scraped fields plus `gemini_status`, `utility_score`, `recommendation`, `gemini_response` (full raw JSON)
+- `eve/jobs.db` — SQLite database, one row per `job_id`, columns include the scraped fields plus `gemini_status`, `utility_score`, `recommendation`, `gemini_response` (full raw JSON)
 
 ## Known limitation
 
