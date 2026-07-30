@@ -1,0 +1,29 @@
+.ljs-save-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 8px;
+  padding: 6px 16px;
+  border-radius: 16px;
+  border: 1px solid #0a66c2;
+  background: #fff;
+  color: #0a66c2;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  line-height: 20px;
+}
+
+.ljs-save-button:hover {
+  background: #eaf3fb;
+}
+
+.ljs-save-button.ljs-saved {
+  border-color: #057642;
+  color: #057642;
+}
+
+.ljs-save-button.ljs-error {
+  border-color: #b74700;
+  color: #b74700;
+}
