@@ -44,10 +44,11 @@
   }
 
   function findSaveButton() {
+    // Matches both the "Save" and already-saved "Saved" states of the button.
     const buttons = [...document.querySelectorAll("button")].filter((b) => {
       const aria = (b.getAttribute("aria-label") || "").trim();
       const text = (b.textContent || "").trim();
-      return /^save\b/i.test(aria) || /^save$/i.test(text);
+      return /^saved?\b/i.test(aria) || /^saved?$/i.test(text);
     });
     return buttons.find(isVisible) || buttons[0] || null;
   }
