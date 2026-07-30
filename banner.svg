@@ -1,0 +1,161 @@
+<svg viewBox="0 0 1200 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Banner for wall-e-eve: a boxy salvage robot labeled val-e on the left facing a sleek hovering scanner drone labeled eve on the right, on a dusk horizon">
+  <style>
+    :root {
+      --sky-top: #0d1b2a;
+      --sky-mid: #4a3550;
+      --sky-bottom: #d98e4a;
+      --ground: #241a13;
+      --ground-far: #362619;
+      --collector-body: #c76b3f;
+      --collector-dark: #8f4a29;
+      --collector-accent: #e8b23d;
+      --scanner-body: #eef3f6;
+      --scanner-shade: #b9c8ce;
+      --scanner-accent: #4fd1e8;
+      --scanner-glow: #163a42;
+      --text-warm: #f5e6c8;
+      --text-dim: #c9a97c;
+    }
+    .title { font-family: Impact, 'Arial Narrow Bold', 'Arial Black', sans-serif; letter-spacing: 0.04em; }
+    .tagline { font-family: 'Trebuchet MS', 'Segoe UI', Verdana, sans-serif; }
+    .caption { font-family: Consolas, 'Courier New', monospace; letter-spacing: 0.12em; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .twinkle { animation: twinkle 4.5s ease-in-out infinite; }
+      .eye-glow { animation: pulse 3.2s ease-in-out infinite; }
+    }
+    @keyframes twinkle { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.95; } }
+    @keyframes pulse { 0%, 100% { opacity: 0.85; } 50% { opacity: 1; } }
+  </style>
+
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="var(--sky-top)"/>
+      <stop offset="62%" stop-color="var(--sky-mid)"/>
+      <stop offset="100%" stop-color="var(--sky-bottom)"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="var(--ground-far)"/>
+      <stop offset="100%" stop-color="var(--ground)"/>
+    </linearGradient>
+    <radialGradient id="collectorEye" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#fff3d0"/>
+      <stop offset="100%" stop-color="var(--collector-accent)"/>
+    </radialGradient>
+    <radialGradient id="scannerEye" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#e9fbff"/>
+      <stop offset="100%" stop-color="var(--scanner-accent)"/>
+    </radialGradient>
+    <radialGradient id="hoverGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="var(--scanner-accent)" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="var(--scanner-accent)" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moon" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#fdf6e3"/>
+      <stop offset="100%" stop-color="#a98f6b"/>
+    </radialGradient>
+  </defs>
+
+  <!-- sky + ground -->
+  <rect x="0" y="0" width="1200" height="500" fill="url(#sky)"/>
+  <circle class="twinkle" cx="120" cy="70" r="1.6" fill="var(--text-warm)"/>
+  <circle class="twinkle" cx="210" cy="130" r="1.1" fill="var(--text-warm)" style="animation-delay:.8s"/>
+  <circle class="twinkle" cx="330" cy="55" r="1.4" fill="var(--text-warm)" style="animation-delay:1.6s"/>
+  <circle class="twinkle" cx="60" cy="180" r="1" fill="var(--text-warm)" style="animation-delay:2.4s"/>
+  <circle class="twinkle" cx="1080" cy="60" r="1.3" fill="var(--text-warm)" style="animation-delay:.5s"/>
+  <circle class="twinkle" cx="150" cy="230" r="1" fill="var(--text-warm)" style="animation-delay:3s"/>
+  <circle cx="1005" cy="95" r="26" fill="url(#moon)" opacity="0.85"/>
+  <rect x="0" y="330" width="1200" height="170" fill="url(#ground)"/>
+  <ellipse cx="600" cy="330" rx="640" ry="14" fill="#000" opacity="0.18"/>
+
+  <!-- title -->
+  <text x="600" y="76" text-anchor="middle" class="title" font-size="58" fill="var(--text-warm)">wall-e-eve</text>
+  <text x="600" y="110" text-anchor="middle" class="tagline" font-size="18" fill="var(--text-dim)">collects the listings. judges the fit.</text>
+
+  <!-- data trail: three file icons drifting from val-e to eve, self-contained SMIL -->
+  <path id="trail" d="M 400 300 Q 600 250 800 300" fill="none" stroke="var(--text-dim)" stroke-width="2" stroke-dasharray="2 10" opacity="0.5"/>
+  <rect x="-8" y="-6" width="16" height="20" rx="2" fill="var(--text-warm)">
+    <animateMotion dur="7s" begin="0s" repeatCount="indefinite"><mpath href="#trail"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.92;1" dur="7s" begin="0s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="-8" y="-6" width="16" height="20" rx="2" fill="var(--text-warm)">
+    <animateMotion dur="7s" begin="2.33s" repeatCount="indefinite"><mpath href="#trail"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.92;1" dur="7s" begin="2.33s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="-8" y="-6" width="16" height="20" rx="2" fill="var(--text-warm)">
+    <animateMotion dur="7s" begin="4.66s" repeatCount="indefinite"><mpath href="#trail"/></animateMotion>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.92;1" dur="7s" begin="4.66s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- ============ val-e: the collector ============ -->
+  <g>
+    <!-- treads -->
+    <rect x="185" y="352" width="150" height="26" rx="13" fill="var(--collector-dark)"/>
+    <circle cx="205" cy="365" r="9" fill="#5c331d"/>
+    <circle cx="235" cy="365" r="9" fill="#5c331d"/>
+    <circle cx="265" cy="365" r="9" fill="#5c331d"/>
+    <circle cx="295" cy="365" r="9" fill="#5c331d"/>
+
+    <!-- torso -->
+    <rect x="195" y="255" width="130" height="100" rx="10" fill="var(--collector-body)" stroke="var(--collector-dark)" stroke-width="3"/>
+    <rect x="210" y="270" width="100" height="8" rx="3" fill="var(--collector-dark)" opacity="0.6"/>
+    <rect x="210" y="286" width="100" height="8" rx="3" fill="var(--collector-dark)" opacity="0.4"/>
+    <circle cx="212" cy="266" r="4" fill="var(--collector-accent)"/>
+    <circle cx="308" cy="266" r="4" fill="var(--collector-accent)"/>
+    <circle cx="212" cy="344" r="4" fill="var(--collector-accent)"/>
+    <circle cx="308" cy="344" r="4" fill="var(--collector-accent)"/>
+
+    <!-- head arm + lens eye -->
+    <rect x="248" y="232" width="14" height="26" fill="var(--collector-dark)"/>
+    <circle cx="255" cy="218" r="24" fill="var(--collector-body)" stroke="var(--collector-dark)" stroke-width="3"/>
+    <circle class="eye-glow" cx="255" cy="218" r="12" fill="url(#collectorEye)"/>
+    <line x1="255" y1="194" x2="255" y2="176" stroke="var(--collector-dark)" stroke-width="3"/>
+    <circle cx="255" cy="172" r="4" fill="var(--collector-accent)"/>
+
+    <!-- arm + folder stack it is scanning -->
+    <rect x="322" y="286" width="46" height="12" rx="6" fill="var(--collector-dark)"/>
+    <g transform="translate(352,268)">
+      <rect x="0" y="18" width="42" height="30" rx="3" fill="#e9dcc0" stroke="#a9925f" stroke-width="2"/>
+      <rect x="6" y="10" width="42" height="30" rx="3" fill="#f5ecd6" stroke="#a9925f" stroke-width="2"/>
+      <rect x="12" y="2" width="42" height="30" rx="3" fill="#fffaf0" stroke="#a9925f" stroke-width="2"/>
+      <circle cx="46" cy="6" r="11" fill="none" stroke="var(--collector-accent)" stroke-width="3"/>
+      <line x1="54" y1="14" x2="62" y2="22" stroke="var(--collector-accent)" stroke-width="3" stroke-linecap="round"/>
+    </g>
+
+    <text x="260" y="410" text-anchor="middle" class="caption" font-size="13" fill="var(--text-dim)">COLLECT</text>
+    <text x="260" y="432" text-anchor="middle" class="title" font-size="24" fill="var(--text-warm)">val-e</text>
+  </g>
+
+  <!-- ============ eve: the scanner ============ -->
+  <g>
+    <ellipse cx="945" cy="352" rx="70" ry="14" fill="url(#hoverGlow)"/>
+
+    <!-- hovering shell -->
+    <ellipse cx="945" cy="290" rx="52" ry="66" fill="var(--scanner-body)" stroke="var(--scanner-shade)" stroke-width="3"/>
+    <ellipse cx="928" cy="260" rx="16" ry="28" fill="#ffffff" opacity="0.55"/>
+
+    <!-- ring eye -->
+    <circle cx="945" cy="288" r="22" fill="var(--scanner-glow)"/>
+    <circle class="eye-glow" cx="945" cy="288" r="14" fill="url(#scannerEye)"/>
+    <circle cx="945" cy="288" r="22" fill="none" stroke="var(--scanner-accent)" stroke-width="2" opacity="0.6"/>
+
+    <!-- fins -->
+    <path d="M 895 300 L 868 320 L 895 322 Z" fill="var(--scanner-shade)"/>
+    <path d="M 995 300 L 1022 320 L 995 322 Z" fill="var(--scanner-shade)"/>
+
+    <!-- scan beam to scorecard -->
+    <path d="M 962 300 L 1030 322 L 1030 300 Z" fill="var(--scanner-accent)" opacity="0.18"/>
+
+    <!-- scorecard -->
+    <g transform="translate(1032,268)">
+      <rect x="0" y="0" width="52" height="66" rx="4" fill="#f5ecd6" stroke="#a9925f" stroke-width="2"/>
+      <line x1="8" y1="14" x2="44" y2="14" stroke="#a9925f" stroke-width="2"/>
+      <line x1="8" y1="26" x2="34" y2="26" stroke="#a9925f" stroke-width="2"/>
+      <line x1="8" y1="38" x2="40" y2="38" stroke="#a9925f" stroke-width="2"/>
+      <path d="M 12 52 L 22 60 L 42 44" fill="none" stroke="#3f8f4a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <text x="945" y="410" text-anchor="middle" class="caption" font-size="13" fill="var(--text-dim)">SCORE</text>
+    <text x="945" y="432" text-anchor="middle" class="title" font-size="24" fill="var(--text-warm)">eve</text>
+  </g>
+</svg>
