@@ -83,7 +83,18 @@ def _get_client() -> genai.Client:
         api_key = os.environ.get("GEMINI_API_KEY")
         if not api_key:
             raise RuntimeError("GEMINI_API_KEY environment variable is not set")
-        _client = genai.Client(api_key=api_key)
+
+        custom_retry = types.HttpRetryOptions(
+            attempts=5,
+            initial_delay=20,
+            max_delay=120.0            
+        )
+        
+        _client = genai.Client(
+            api_key=api_key, 
+            http_options=types.HttpOptions(retry_options=custom_retry)
+        )
+        
     return _client
 
 
